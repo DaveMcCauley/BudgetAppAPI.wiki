@@ -19,6 +19,8 @@ Here is a working v.0.0 list of actions users can take that cause persistence on
 * createTimeline
 * removeTimelineFromCard
 * updateTimeline
+* addMemberToCard
+* removeMemberFromCard
 
 
 ## Lists
